@@ -8,6 +8,9 @@ Px Viewerは、PxDownloaderで保存したイラストや漫画などの画像�
 
 HTMLファイル単体で動作するため、インストールや専用の実行環境は必要ありません。
 
+<img width="1920" height="1207" alt="sample1low" src="https://github.com/user-attachments/assets/93a122a9-dad8-4e17-90f5-733d376ab69e" />
+
+
 ## 主な機能
 
 - 作品のサムネイル一覧表示
